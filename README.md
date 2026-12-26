@@ -35,7 +35,7 @@ AI & Data Science Enthusiast | Software Development | EdTech
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sarrah-1&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=SaraOuaday&theme=tokyonight&hide_border=true"/>
 </p>
 
 ## 🌐 Connect With Me
@@ -44,8 +44,8 @@ AI & Data Science Enthusiast | Software Development | EdTech
   <a href="https://www.linkedin.com/in/sara-ouaday">
     <img src="https://img.shields.io/badge/LinkedIn-Sara%20Ouaday-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/Sarrah-1">
-    <img src="https://img.shields.io/badge/GitHub-Sarrah--1-181717?style=for-the-badge&logo=github"/>
+  <a href="https://github.com/SaraOuaday">
+    <img src="https://img.shields.io/badge/GitHub-SaraOuaday-181717?style=for-the-badge&logo=github"/>
   </a>
 </p>
 
