@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img width="100%" alt="Sara Ouaday Banner" src="https://github.com/user-attachments/assets/c2a978c1-7873-4d7a-ba9a-6dc1a7039906"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Sara Ouaday</h1>
 
 <h3 align="center">
@@ -16,7 +20,7 @@ AI & Data Science Enthusiast | Software Development | EdTech
 ## 🛠️ Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,spring,fastapi,mysql,postgres,docker,kubernetes,git,github&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,spring,fastapi,mysql,postgres,docker,kubernetes,git,github&perline=8"/>
 </p>
 
 ## 🚀 Featured Projects
@@ -28,20 +32,10 @@ AI & Data Science Enthusiast | Software Development | EdTech
 | **NakhilGest** | Printing business management system |
 | **Learning Analytics** | Educational data analysis |
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sarrah-1&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarrah-1&layout=compact&theme=tokyonight" />
-</p>
-
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sarrah-1&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Sarrah-1&theme=tokyonight&hide_border=true"/>
 </p>
 
 ## 🌐 Connect With Me
@@ -54,6 +48,9 @@ AI & Data Science Enthusiast | Software Development | EdTech
     <img src="https://img.shields.io/badge/GitHub-Sarrah--1-181717?style=for-the-badge&logo=github"/>
   </a>
 </p>
+
+---
+
 <p align="center">
-Building technology. Empowering education. Creating impact.
+  <i>Building technology. Empowering education. Creating impact.</i>
 </p>
